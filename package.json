@@ -1,0 +1,19 @@
+{
+  "name": "monad-liquid",
+  "version": "0.1.0",
+  "description": "MonadLiquid - High-Performance DEX on Monad Blockchain",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network monadTestnet",
+    "test": "npx hardhat test",
+    "dev": "cd frontend && npm start"
+  },
+  "keywords": ["monad", "dex", "defi", "blockchain", "swap", "liquidity"],
+  "author": "MonadLiquid Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ВАШЕ_ИМЯ/monad-liquid.git"
+  }
+}
